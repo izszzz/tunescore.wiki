@@ -1,0 +1,1 @@
+[Dammy Data](https://stripe.com/docs/testing?locale=ja-JP)
