@@ -1,6 +1,6 @@
 # default user
 
-```:.env
+```txt:.env
 UID=
 GID=
 ```
