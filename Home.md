@@ -1,3 +1,3 @@
 Welcome to the tunescore wiki!
 
-http://34.168.62.187/
+https://github.com/izszzz/tunescore/wiki/_new
