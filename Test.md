@@ -2,4 +2,4 @@
 
 # Playwright Crash
 
-- edit .wslconfig
+- edit `.wslconfig`
