@@ -1,5 +1,4 @@
 ```
-/audiveris/gradlew build
-/audiveris/gradlew run
-/audiveris/gradlew run -PcmdLineArgs="-help"
+java -cp "audiveris/Audiveris-5.2.5/lib/*" Audiveris
+java -cp "audiveris/Audiveris-5.2.5/lib/*" Audiveris -help
 ```
