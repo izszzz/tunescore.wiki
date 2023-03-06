@@ -1,1 +1,1 @@
-- [iTunes SearchApi](https://performance-partners.apple.com/search-api)
+- [iTunes Search API](https://performance-partners.apple.com/search-api)
