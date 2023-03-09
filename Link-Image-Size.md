@@ -8,6 +8,6 @@
 # Channel
 |         | small  | medium  | large   |
 |---------|--------|---------|---------|
-| itunes  |      |       |      |
-| youtube | 88 | 240 | 800 |
+| itunes  | none   | none    | none    |
+| youtube | 88     | 240     | 800     |
 | spotify |      |      |      |
