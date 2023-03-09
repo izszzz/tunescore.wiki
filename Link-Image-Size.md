@@ -1,5 +1,13 @@
+# Music
 |         | small  | medium  | large   |
 |---------|--------|---------|---------|
 | itunes  | 30     | 60      | 100     |
 | youtube | 120x90 | 320x180 | 480x360 |
 | spotify | 64     | 300     | 640     |
+
+# Channel
+|         | small  | medium  | large   |
+|---------|--------|---------|---------|
+| itunes  | 88     |       |      |
+| youtube | 88 | 240 | 800 |
+| spotify |      |      |      |
