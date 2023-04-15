@@ -1,6 +1,6 @@
 1. `docker-compose build`
 
-2. 
+2. Build Audiveris
 ```
 cd audiveris && \
 git config --global --add safe.directory /home/pwuser/app/audiveris && \
