@@ -1,14 +1,5 @@
-[Playwright Test Example](https://github.com/microsoft/playwright/find/main) search word `spec`
+# Cypress
 
-# Playwright Crash
+## Social Logins
 
-- edit `.wslconfig`
-
-# Playwright Command
-
-```
-su pwuser
-npx playwright codegen http://localhost:3000/
-npx playwright test
-npx playwright show-report
-```
+https://next-auth.js.org/tutorials/testing-with-cypress
