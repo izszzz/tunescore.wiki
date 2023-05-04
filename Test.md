@@ -1,5 +1,7 @@
-# Cypress
+# Playwright
 
-## Social Logins
+## Navigation failed because page crashed!
 
-https://next-auth.js.org/tutorials/testing-with-cypress
+```
+npx playwright test --workers=1..n
+```
